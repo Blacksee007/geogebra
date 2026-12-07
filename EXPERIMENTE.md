@@ -6,6 +6,14 @@ Fork: https://github.com/Blacksee007/geogebra
 
 Originalquelle: https://github.com/geogebra/geogebra
 
+## Gepruefter Stand
+
+Am 7. Dezember 2026 unter Windows geprueft:
+Gradle-Konfiguration, Java-Kompilierung, GWT-Kompilierung und Serverstart
+waren erfolgreich. Die Calculator Suite wurde unter
+`http://127.0.0.1:8888/suite.html` geoeffnet; `2 + 2` ergab `4`.
+Die alternative Classic-5-Desktopfassung wurde nicht gestartet.
+
 ## Starten unter Windows
 
 Im Repository in PowerShell ausfuehren:
