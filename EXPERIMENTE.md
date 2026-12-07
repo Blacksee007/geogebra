@@ -1,6 +1,6 @@
 # GeoGebra lokal ausprobieren
 
-Arbeitszweig: `experiments`
+Arbeitszweig: `experiments/windows-playground`
 
 Fork: https://github.com/Blacksee007/geogebra
 
@@ -56,7 +56,8 @@ Die lokale Kopie wurde mit verkuerzter Historie angelegt.
 Vor groesseren Vergleichen bei Bedarf mit `git fetch --unshallow upstream`
 die Historie nachladen.
 
-Der Zweig `experiments` beginnt beim aktuellen Originalstand.
+Der Zweig `experiments/windows-playground` beginnt beim aktuellen Originalstand.
 Bereits vorhandene Zweige des Forks bleiben erhalten.
 
 GeoGebra-Lizenzbedingungen: https://www.geogebra.org/license
+
