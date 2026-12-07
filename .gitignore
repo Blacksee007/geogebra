@@ -1,0 +1,11 @@
+# Local Gradle/Kotlin build products
+**/.gradle/
+**/.kotlin/
+**/build/
+
+# Generated GWT development application
+/source/web/web/war/
+
+# JVM crash dumps
+hs_err_pid*.log
+*.hprof
